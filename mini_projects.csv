@@ -1,0 +1,50 @@
+
+project_id,title,description,domain,required_skills,difficulty,interests
+1,Student Performance Prediction,Predict student performance,AI,Python;Pandas;Machine Learning,Beginner,Artificial Intelligence;Education
+2,Hospital Management System,Manage hospital records,Healthcare,Python;SQL;HTML;CSS,Intermediate,Healthcare;Web Development
+3,Online Shopping Website,Create an online shopping website,Web Development,HTML;CSS;JavaScript;SQL,Beginner,Web Development
+4,Crop Disease Detection,Detect crop diseases, Agriculture,Python;Machine Learning;Deep Learning,Advanced,Agriculture;Artificial Intelligence
+5,Student Attendance System,Manage student attendance,Education,Python;SQL;HTML,Beginner,Education;Web Development
+6,Chatbot Application,Build an intelligent chatbot,AI,Python;NLP;Machine Learning,Intermediate,Artificial Intelligence;Education
+7,Weather Forecast Dashboard,Display weather information,Data Science,Python;Pandas;Data Visualization,Beginner,Data Science
+8,Phishing Website Detection,Detect phishing websites,Cybersecurity,Python;Machine Learning;Scikit-learn,Advanced,Cybersecurity;Artificial Intelligence
+9,Expense Tracker,Record daily expenses,Software,python;sql;streamlit,Beginner,
+10,Spam Email Classifier,Detect spam emails,NLP,python;scikit-learn;nlp,Beginner,
+11,Resume Screener,Rank resumes for a job,NLP,python;nlp;scikit-learn,Intermediate,
+12,Library Management System,Manage book issue and return,Software,java;sql,Beginner,
+13,Plant Disease Detector,Identify leaf diseases,Computer Vision,python;deep learning;opencv,Advanced,
+14,Student Marks Dashboard,Visualise student marks,Data Science,python;pandas;streamlit,Beginner,
+15,House Price Predictor,Predict house prices,Machine Learning,python;pandas;scikit-learn,Beginner,
+16,Movie Recommender,Recommend similar movies,Machine Learning,python;pandas;scikit-learn,Intermediate,
+17,News Summariser,Summarise news articles,NLP,python;nlp;transformers,Intermediate,
+18,Sentiment Analyser,Classify product reviews,NLP,python;nlp;transformers,Intermediate,
+19,College Chatbot,Answer college questions,NLP,python;nlp;fastapi,Intermediate,
+20,Fake News Detector,Flag misleading news,NLP,python;nlp;scikit-learn,Intermediate,
+21,Language Translator,Translate text between languages,NLP,python;nlp;transformers,Advanced,
+22,Face Attendance System,Mark attendance by face,Computer Vision,python;opencv;sql,Intermediate,
+23,Sign Language Reader,Recognise hand signs,Computer Vision,python;deep learning;opencv,Advanced,
+24,Number Plate Reader,Read vehicle number plates,Computer Vision,python;opencv,Intermediate,
+25,Mask Detector,Detect face masks,Computer Vision,python;opencv;deep learning,Intermediate,
+26,Document Scanner,Straighten photos of documents,Computer Vision,python;opencv,Beginner,
+27,Online Quiz App,Timed quizzes with scores,Web,html;css;javascript,Beginner,
+28,Portfolio Website,Showcase your work,Web,html;css,Beginner,
+29,To Do List App,Manage daily tasks,Web,html;css;javascript,Beginner,
+30,Placement Portal,Connect students with jobs,Web,java;sql;html;css,Intermediate,
+31,Event Registration Portal,Register for college events,Web,html;css;javascript;sql,Intermediate,
+32,Food Ordering System,Order food from the canteen,Web,java;sql;html,Intermediate,
+33,Hostel Management System,Manage rooms and fees,Software,java;sql,Beginner,
+34,Bank Account Simulator,Practise deposits and withdrawals,Software,java,Beginner,
+35,Hospital Appointment System,Book doctor appointments,Software,java;sql,Intermediate,
+36,Inventory Manager,Track shop stock,Software,python;sql,Beginner,
+37,Sales Analysis Report,Find sales trends,Data Science,python;pandas,Beginner,
+38,Stock Trend Dashboard,Explore stock prices,Data Science,python;pandas;streamlit,Intermediate,
+39,Weather Dashboard,Show weather trends,Data Science,python;pandas;streamlit,Beginner,
+40,Traffic Forecaster,Forecast road traffic,Data Science,python;pandas;deep learning,Advanced,
+41,Loan Approval Predictor,Predict loan approval,Machine Learning,python;pandas;scikit-learn,Intermediate,
+42,Student Performance Predictor,Predict exam results,Machine Learning,python;pandas;scikit-learn,Beginner,
+43,Fraud Detection,Flag unusual transactions,Machine Learning,python;scikit-learn;sql,Advanced,
+44,Crop Recommender,Suggest crops for soil,Machine Learning,python;scikit-learn;streamlit,Intermediate,
+45,Password Strength Checker,Score password strength,Security,python;security,Beginner,
+46,Phishing URL Detector,Detect harmful links,Security,python;scikit-learn;security,Intermediate,
+47,File Encryption Tool,Lock files with a password,Security,python;security,Beginner,
+48,Login System with OTP,Verify users with a code,Security,java;sql;security,Intermediate,
